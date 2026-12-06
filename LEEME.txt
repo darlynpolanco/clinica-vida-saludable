@@ -1,0 +1,21 @@
+CLÍNICA VIDA SALUDABLE - FASE 2 JAVASCRIPT
+
+ARCHIVOS
+- index.html: página principal y filtro de servicios.
+- citas.html: formulario de solicitud de citas.
+- estilos.css: estilos compartidos para ambas páginas.
+- script.js: validación y filtro dinámico, ejecutados en el navegador.
+
+CÓMO ABRIR EN VS CODE
+1. Copia estos cuatro archivos dentro de una carpeta.
+2. Abre esa carpeta en Visual Studio Code.
+3. Abre index.html en el navegador (puedes usar la extensión Live Server).
+4. Entra a “Solicitar una cita” para probar la validación.
+
+FUNCIONES JAVASCRIPT CON PARÁMETROS
+- validarCorreo(correo): comprueba el formato del correo electrónico.
+- mostrarError(campo, mensaje): muestra o limpia el mensaje de un campo.
+- filtrarServicios(termino, elementos): muestra solo los servicios coincidentes.
+- validarFormulario(formulario): revisa campos obligatorios y presenta errores o confirmación.
+
+El formulario es una demostración local. No envía ni almacena datos y no requiere servidor.

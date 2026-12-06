@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Clínica Vida Saludable: atención médica cercana y servicios para toda la familia.">
+  <title>Clínica Vida Saludable | Inicio</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <div class="marca">
+      <a class="marca__nombre" href="index.html">Clínica Vida Saludable</a>
+      <p>Cuidamos de ti y de tu familia</p>
+    </div>
+    <nav class="navegacion" aria-label="Navegación principal">
+      <a href="index.html" aria-current="page">Inicio</a>
+      <a href="citas.html">Solicitar una cita</a>
+    </nav>
+  </header>
+  <main class="contenedor">
+    <section class="tarjeta bienvenida">
+      <div>
+        <p class="sobretitulo">Atención médica para toda la familia</p>
+        <h1>Tu salud es nuestra prioridad</h1>
+        <p>En Clínica Vida Saludable ofrecemos atención médica cercana y de calidad. Nuestro objetivo es ayudarte a cuidar tu bienestar mediante servicios profesionales y una atención enfocada en cada paciente.</p>
+        <a class="boton" href="citas.html">Solicitar una cita</a>
+      </div>
+      <div class="ilustracion" aria-hidden="true">
+        <svg viewBox="0 0 260 180">
+          <circle cx="218" cy="36" r="20" fill="#bfe7eb"/>
+          <path d="M28 82 130 27l102 55" fill="#176f89"/>
+          <rect x="48" y="78" width="164" height="83" rx="5" fill="#fff" stroke="#176f89" stroke-width="4"/>
+          <rect x="111" y="119" width="38" height="42" rx="3" fill="#bfe7eb" stroke="#176f89" stroke-width="3"/>
+          <rect x="69" y="98" width="24" height="24" rx="2" fill="#e4f3f5" stroke="#176f89" stroke-width="3"/>
+          <rect x="167" y="98" width="24" height="24" rx="2" fill="#e4f3f5" stroke="#176f89" stroke-width="3"/>
+          <path d="M130 49v25M117.5 61.5h25" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+          <path d="M25 166h210" stroke="#8bd1d8" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </section>
+    <section class="tarjeta" aria-labelledby="titulo-servicios">
+      <div class="cabecera-seccion">
+        <div>
+          <p class="sobretitulo">Atención integral</p>
+          <h2 id="titulo-servicios">Nuestros servicios</h2>
+          <p>Contamos con servicios pensados para el cuidado de toda la familia.</p>
+        </div>
+        <a class="enlace" href="citas.html">Ver formulario de citas <span aria-hidden="true">→</span></a>
+      </div>
+      <label class="etiqueta-busqueda" for="busqueda-servicios">Buscar un servicio</label>
+      <input class="campo-busqueda" id="busqueda-servicios" type="search" placeholder="Ej.: pediatría, consulta..." autocomplete="off">
+      <p id="estado-busqueda" class="ayuda" aria-live="polite">Mostrando todos los servicios.</p>
+      <ul class="lista-servicios" id="lista-servicios">
+        <li class="servicio" data-servicio="medicina general"><span class="servicio__icono" aria-hidden="true">✚</span><span><strong>Medicina general</strong><small>Evaluación y orientación para tu bienestar.</small></span></li>
+        <li class="servicio" data-servicio="pediatria"><span class="servicio__icono" aria-hidden="true">♡</span><span><strong>Pediatría</strong><small>Atención médica para niños y adolescentes.</small></span></li>
+        <li class="servicio" data-servicio="odontologia"><span class="servicio__icono" aria-hidden="true">✦</span><span><strong>Odontología</strong><small>Cuidado y prevención de la salud bucal.</small></span></li>
+        <li class="servicio" data-servicio="cardiologia"><span class="servicio__icono" aria-hidden="true">♥</span><span><strong>Cardiología</strong><small>Consulta y seguimiento de la salud del corazón.</small></span></li>
+      </ul>
+      <p id="sin-resultados" class="sin-resultados" hidden>No encontramos servicios que coincidan con tu búsqueda.</p>
+    </section>
+  </main>
+  <footer class="pie"><p>Clínica Vida Saludable · Cuidamos de ti y de tu familia</p></footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Completa el formulario para solicitar una cita en Clínica Vida Saludable.">
+  <title>Clínica Vida Saludable | Solicitar cita</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <div class="marca">
+      <a class="marca__nombre" href="index.html">Clínica Vida Saludable</a>
+      <p>Cuidamos de ti y de tu familia</p>
+    </div>
+    <nav class="navegacion" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="citas.html" aria-current="page">Solicitar una cita</a>
+    </nav>
+  </header>
+  <main class="contenedor contenedor--formulario">
+    <section class="tarjeta">
+      <p class="sobretitulo">Estamos para ayudarte</p>
+      <h1>Solicita tu cita médica</h1>
+      <p class="introduccion">Completa los siguientes datos. Los campos marcados con <span aria-hidden="true">*</span> son obligatorios.</p>
+      <div id="resumen-errores" class="aviso aviso--error" role="alert" tabindex="-1" hidden></div>
+      <div id="mensaje-exito" class="aviso aviso--exito" role="status" tabindex="-1" hidden></div>
+      <form id="formulario-citas" novalidate>
+        <div class="grupo-campo">
+          <label for="nombre">Nombre completo <span aria-hidden="true">*</span></label>
+          <input id="nombre" name="nombre" type="text" autocomplete="name" required minlength="3" aria-describedby="error-nombre">
+          <small class="error-campo" id="error-nombre"></small>
+        </div>
+        <div class="grupo-campo">
+          <label for="correo">Correo electrónico <span aria-hidden="true">*</span></label>
+          <input id="correo" name="correo" type="email" autocomplete="email" required aria-describedby="error-correo">
+          <small class="error-campo" id="error-correo"></small>
+        </div>
+        <div class="grupo-campo">
+          <label for="telefono">Número de teléfono <span aria-hidden="true">*</span></label>
+          <input id="telefono" name="telefono" type="tel" autocomplete="tel" required minlength="7" aria-describedby="error-telefono">
+          <small class="error-campo" id="error-telefono"></small>
+        </div>
+        <div class="grupo-campo">
+          <label for="servicio">Servicio médico <span aria-hidden="true">*</span></label>
+          <select id="servicio" name="servicio" required aria-describedby="error-servicio">
+            <option value="">Selecciona un servicio</option>
+            <option value="Medicina general">Medicina general</option>
+            <option value="Pediatría">Pediatría</option>
+            <option value="Odontología">Odontología</option>
+            <option value="Cardiología">Cardiología</option>
+          </select>
+          <small class="error-campo" id="error-servicio"></small>
+        </div>
+        <div class="grupo-campo">
+          <label for="fecha">Fecha preferida <span aria-hidden="true">*</span></label>
+          <input id="fecha" name="fecha" type="date" required aria-describedby="error-fecha">
+          <small class="error-campo" id="error-fecha"></small>
+        </div>
+        <div class="grupo-campo">
+          <label for="comentario">Comentario adicional <span class="opcional">(opcional)</span></label>
+          <textarea id="comentario" name="comentario" rows="4" placeholder="Escribe aquí algún detalle (opcional)"></textarea>
+        </div>
+        <button class="boton" type="submit">Validar solicitud</button>
+        <p class="nota-formulario">Este formulario funciona en el navegador y no envía ni almacena información.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="pie"><p>Clínica Vida Saludable · Cuidamos de ti y de tu familia</p></footer>
+</body>
+</html>
